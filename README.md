@@ -358,7 +358,6 @@ I directed a coding agent (Claude Code) through the whole build.
 - `npx deepspace test run tests/triphive.spec.ts`: two real accounts. A creates a trip, B **cannot** see it by URL, B joins by code, A's stops appear live for B, and an overlap produces a plan issue that B sees.
 - A manual prod run of Hive: overview → Exa search → geocode → two proposals with sources → vote → the stop lands live.
 
-**What I verified myself:** _<!-- TODO(applicant): fill in what you personally clicked through and checked, e.g. two browsers on the live URL, invite flow, Hive proposals + voting, email received -->_
 
 </details>
 

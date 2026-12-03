@@ -24,6 +24,12 @@
 
 TripHive lets a group of friends plan one trip together. Everyone edits the same day-by-day itinerary in real time. **Hive** is the one assistant: it checks the plan for clashes, researches real places and suggests changes, and the group votes before any change is applied.
 
+### 🙋 Who it's for
+
+- **Friends planning a trip together** who are tired of plans scattered across chats, docs and screenshots.
+- **The organiser** who wants everyone's say without losing control: changes go to a vote, or the organiser approves.
+- **Solo travellers** looking for company: publish your trip and find people heading to the same place on the same dates.
+
 ## 🎬 Take the tour
 
 Click a step to expand it. Every screenshot is a real capture from production, using demo personas.

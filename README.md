@@ -13,7 +13,7 @@
 
 <sub>▶ <a href="brag-output/brag.mp4"><b>Watch the full 60-second demo</b></a> (with voiceover) · <a href="brag-output/brag-music-only.mp4">music-only cut</a></sub>
 
-[**Tour**](#-take-the-tour) · [**How it works**](#-how-it-works) · [**Quick start**](#-quick-start) · [**Deep dives**](#-deep-dives)
+[**Tour**](#-take-the-tour) · [**How it works**](#-how-it-works) · [**Quick start**](#-quick-start) · [**Related**](#-related) · [**Deep dives**](#-deep-dives)
 
 </div>
 
@@ -189,6 +189,10 @@ Key files:
 - `src/pages/(app)/(protected)/trips/`: UI
 - `src/schemas/social-schemas.ts`, `src/server/social.ts`: the social layer
 - `src/pages/(app)/(protected)/{discover,inbox,profile,people}`: Discover, Inbox and profiles
+
+## 🔗 Related
+
+- [**Hive on a Sprite**](https://github.com/veerefines/hive-sprite): a solo, personal version of Hive running on a Fly.io Sprite. It reuses TripHive's plan checks, routing and budget modules.
 
 ## 📚 Deep dives
 

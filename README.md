@@ -13,7 +13,7 @@
 
 <sub>▶ <a href="brag-output/brag.mp4"><b>Watch the full 60-second demo</b></a> (with voiceover) · <a href="brag-output/brag-music-only.mp4">music-only cut</a></sub>
 
-[**Tour**](#-take-the-tour) · [**How it works**](#-how-it-works) · [**Quick start**](#-quick-start) · [**Deep dives**](#-deep-dives)
+[**Tour**](#-take-the-tour) · [**How it works**](#-how-it-works) · [**Quick start**](#-quick-start) · [**Related**](#-related) · [**Deep dives**](#-deep-dives)
 
 </div>
 
@@ -23,6 +23,12 @@
 > TripHive gives the group one live itinerary, and **Hive**, the one assistant, catches what humans miss. The group votes before anything changes.
 
 TripHive lets a group of friends plan one trip together. Everyone edits the same day-by-day itinerary in real time. **Hive** is the one assistant: it checks the plan for clashes, researches real places and suggests changes, and the group votes before any change is applied.
+
+### 🙋 Who it's for
+
+- **Friends planning a trip together** who are tired of plans scattered across chats, docs and screenshots.
+- **The organiser** who wants everyone's say without losing control: changes go to a vote, or the organiser approves.
+- **Solo travellers** looking for company: publish your trip and find people heading to the same place on the same dates.
 
 ## 🎬 Take the tour
 
@@ -183,6 +189,10 @@ Key files:
 - `src/pages/(app)/(protected)/trips/`: UI
 - `src/schemas/social-schemas.ts`, `src/server/social.ts`: the social layer
 - `src/pages/(app)/(protected)/{discover,inbox,profile,people}`: Discover, Inbox and profiles
+
+## 🔗 Related
+
+- [**Hive on a Sprite**](https://github.com/veerefines/hive-sprite): a solo, personal version of Hive running on a Fly.io Sprite. It reuses TripHive's plan checks, routing and budget modules.
 
 ## 📚 Deep dives
 
@@ -348,7 +358,6 @@ I directed a coding agent (Claude Code) through the whole build.
 - `npx deepspace test run tests/triphive.spec.ts`: two real accounts. A creates a trip, B **cannot** see it by URL, B joins by code, A's stops appear live for B, and an overlap produces a plan issue that B sees.
 - A manual prod run of Hive: overview → Exa search → geocode → two proposals with sources → vote → the stop lands live.
 
-**What I verified myself:** _<!-- TODO(applicant): fill in what you personally clicked through and checked, e.g. two browsers on the live URL, invite flow, Hive proposals + voting, email received -->_
 
 </details>
 
